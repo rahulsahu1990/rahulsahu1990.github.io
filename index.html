@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rahul Sahu | Mechanical Engineering, CGIT Raipur</title>
+<meta name="description" content="Rahul Sahu, Assistant Professor of Mechanical Engineering at Chhattisgarh Institute of Technology (CGIT), Raipur, and Ph.D. scholar at IIT Bhilai researching electrohydrodynamic (EHD) conduction pumping for electronics cooling.">
+<meta name="keywords" content="Rahul Sahu, Mechanical Engineering, Assistant Professor, CGIT Raipur, GEC Raipur, Electrohydrodynamic Conduction Pumping, EHD pump, COMSOL Multiphysics, IIT Bhilai">
+<meta property="og:title" content="Rahul Sahu | Mechanical Engineering">
+<meta property="og:description" content="Assistant Professor at CGIT Raipur and Ph.D. scholar at IIT Bhilai, researching electrohydrodynamic pumps for electronics cooling.">
+<meta property="og:type" content="profile">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Rahul Sahu","jobTitle":"Assistant Professor, Mechanical Engineering",
+"worksFor":{"@type":"CollegeOrUniversity","name":"Chhattisgarh Institute of Technology (CGIT), Raipur"},
+"alumniOf":[{"@type":"CollegeOrUniversity","name":"Indian Institute of Technology Bombay"},{"@type":"CollegeOrUniversity","name":"Bhilai Institute of Technology, Durg"}],
+"knowsAbout":["Electrohydrodynamics","EHD conduction pumping","Heat transfer","Fluid mechanics","COMSOL Multiphysics"],
+"email":"mailto:rahuliitb14@gmail.com",
+"sameAs":["https://scholar.google.com/citations?user=5gPqKdQAAAAJ","https://orcid.org/0000-0002-1454-8646","https://www.researchgate.net/profile/Rahul-Sahu-37","https://www.linkedin.com/in/rahul-sahu-04964964/"]}
+</script>
+<style>
+:root{
+  --navy:#14273F; --ink:#2B3340; --muted:#5D6878; --mist:#EEF2F6; --line:#D6DDE6;
+  --brass:#A87C2A; --white:#FFFFFF;
+  --serif:"Literata",Georgia,serif; --sans:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --wrap:1120px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;font-family:var(--sans);font-size:17px;line-height:1.65;color:var(--ink);background:var(--white);-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:var(--navy);text-decoration:underline;text-decoration-color:var(--brass);text-decoration-thickness:1.5px;text-underline-offset:3px}
+a:hover{color:var(--brass)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--brass);outline-offset:3px;border-radius:2px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 28px}
+h1,h2,h3{font-family:var(--serif);color:var(--navy);line-height:1.2;margin:0}
+h2{font-size:2.1rem;font-weight:600;letter-spacing:-.01em;margin-bottom:.6rem}
+h3{font-size:1.2rem;font-weight:600;margin:2rem 0 .6rem}
+p{margin:0 0 1rem}
+.lede{font-size:1.1rem;color:var(--muted);max-width:62ch;margin-bottom:2.4rem}
+
+/* Navigation */
+.nav{position:sticky;top:0;z-index:10;background:var(--navy)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.brand{font-family:var(--serif);font-weight:600;font-size:1.15rem;color:var(--white);text-decoration:none}
+.brand:hover{color:var(--white)}
+.nav ul{list-style:none;display:flex;gap:26px;margin:0;padding:0}
+.nav ul a{color:#C9D3E3;text-decoration:none;font-size:.92rem;font-weight:500}
+.nav ul a:hover{color:var(--white)}
+.menu-btn{display:none;background:none;border:1px solid #3B5170;color:var(--white);font:inherit;font-size:.9rem;padding:6px 12px;border-radius:4px;cursor:pointer}
+
+/* Hero */
+.hero{padding:76px 0 64px;border-bottom:1px solid var(--line)}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(2.6rem,5.5vw,4rem);font-weight:700;letter-spacing:-.02em;margin-bottom:1rem}
+.role{font-size:1.15rem;color:var(--ink);margin-bottom:.3rem}
+.role-sub{color:var(--muted);margin-bottom:1.6rem}
+.statement{font-family:var(--serif);font-size:1.25rem;line-height:1.55;color:var(--navy);max-width:34ch;margin-bottom:1.8rem}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:11px 20px;border-radius:4px;font-weight:600;font-size:.95rem;text-decoration:none}
+.btn-primary{background:var(--navy);color:var(--white)}
+.btn-primary:hover{background:#1E3757;color:var(--white)}
+.btn-ghost{border:1.5px solid var(--navy);color:var(--navy)}
+.btn-ghost:hover{background:var(--mist);color:var(--navy)}
+figure{margin:0}
+.pump svg{width:100%;height:auto}
+.pump figcaption{font-size:.85rem;color:var(--muted);margin-top:10px;max-width:48ch}
+.flow{stroke-dasharray:6 10;animation:flow 2.8s linear infinite}
+.flow.s{animation-duration:3.4s}
+@keyframes flow{to{stroke-dashoffset:-32}}
+@media (prefers-reduced-motion:reduce){.flow{animation:none}}
+
+/* Sections */
+section.block{padding:84px 0}
+section.alt{background:var(--mist)}
+.two{display:grid;grid-template-columns:260px 1fr;gap:56px;align-items:start}
+.portrait img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:6px}
+.portrait p{font-size:.88rem;color:var(--muted);margin-top:12px}
+.timeline{list-style:none;margin:0;padding:0;border-left:2px solid var(--line)}
+.timeline li{position:relative;padding:0 0 1.2rem 22px}
+.timeline li::before{content:"";position:absolute;left:-6px;top:.55em;width:10px;height:10px;border-radius:50%;background:var(--white);border:2px solid var(--brass)}
+.timeline .when{display:block;font-size:.88rem;color:var(--muted)}
+.timeline strong{color:var(--navy)}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+.cols h3{margin-top:0;padding-top:14px;border-top:2px solid var(--navy)}
+.cols ul{padding-left:1.1rem;margin:0}
+.cols li{margin-bottom:.6rem}
+.status{font-size:.85rem;color:var(--muted)}
+.facts{display:flex;flex-wrap:wrap;gap:12px 40px;margin:0 0 2.2rem;padding:0}
+.facts div{display:flex;flex-direction:column}
+.facts dt{font-size:.88rem;color:var(--muted)}
+.facts dd{margin:0;font-family:var(--serif);font-size:1.6rem;font-weight:600;color:var(--navy)}
+ol.pubs{padding-left:1.4rem;margin:0}
+ol.pubs li{margin-bottom:1rem;padding-left:.3rem;max-width:80ch}
+.muted{color:var(--muted)}
+table{width:100%;border-collapse:collapse;font-size:.95rem}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--navy);border-bottom:2px solid var(--navy)}
+td.num{text-align:right;white-space:nowrap}
+.table-wrap{overflow-x:auto}
+.list-plain{padding-left:1.1rem}
+.list-plain li{margin-bottom:.55rem}
+.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+.contact-grid h3{margin-top:0}
+footer{background:var(--navy);color:#C9D3E3;padding:28px 0;font-size:.9rem}
+footer a{color:var(--white)}
+
+/* Responsive */
+@media (max-width:900px){
+  .hero .wrap{grid-template-columns:1fr;gap:40px}
+  .two{grid-template-columns:1fr;gap:32px}
+  .portrait{max-width:220px}
+  .cols,.contact-grid{grid-template-columns:1fr;gap:28px}
+  .menu-btn{display:block}
+  .nav ul{display:none;position:absolute;top:60px;left:0;right:0;background:var(--navy);flex-direction:column;gap:0;padding:8px 28px 16px}
+  .nav ul.open{display:flex}
+  .nav ul a{display:block;padding:10px 0}
+  section.block{padding:60px 0}
+  h2{font-size:1.75rem}
+}
+</style>
+</head>
+<body>
+
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="#top">Rahul Sahu</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
+    <ul id="menu">
+      <li><a href="#about">About</a></li>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#publications">Publications</a></li>
+      <li><a href="#teaching">Teaching</a></li>
+      <li><a href="#development">Development</a></li>
+      <li><a href="#service">Service</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <h1>Rahul Sahu</h1>
+      <p class="role">Assistant Professor of Mechanical Engineering<br>Chhattisgarh Institute of Technology (CGIT), Raipur</p>
+      <p class="role-sub">Ph.D. scholar, Indian Institute of Technology Bhilai</p>
+      <p class="statement">I study how electric fields can pump liquids with no moving parts, and how that can keep electronics cool.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://drive.google.com/file/d/1MKXCZhuJCCdfqeyJGhMi_Deh3JoC704W/view?usp=sharing">Download CV</a>
+        <a class="btn btn-ghost" href="#publications">View publications</a>
+      </div>
+    </div>
+
+    <figure class="pump">
+      <svg viewBox="0 0 560 330" role="img" aria-labelledby="pumpTitle pumpDesc">
+        <title id="pumpTitle">Schematic of an electrohydrodynamic conduction pump</title>
+        <desc id="pumpDesc">A converging channel filled with dielectric liquid. Pairs of planar electrodes on the lower wall drive the liquid from left to right.</desc>
+        <defs>
+          <linearGradient id="liquid" x1="0" x2="1" y1="0" y2="0">
+            <stop offset="0" stop-color="#E3EAF2"/><stop offset="1" stop-color="#D5DFEA"/>
+          </linearGradient>
+          <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#14273F"/></marker>
+        </defs>
+        <!-- liquid -->
+        <path d="M30 70 L530 105 L530 225 L30 260 Z" fill="url(#liquid)"/>
+        <!-- walls -->
+        <path d="M30 70 L530 105" stroke="#14273F" stroke-width="4" fill="none"/>
+        <path d="M30 260 L530 225" stroke="#14273F" stroke-width="4" fill="none"/>
+        <!-- streamlines -->
+        <g fill="none" stroke="#14273F" stroke-width="1.6" stroke-linecap="round" opacity=".55">
+          <path class="flow s" d="M40 98 C200 104 360 118 520 128"/>
+          <path class="flow" d="M40 130 C200 134 360 142 520 148"/>
+          <path class="flow" d="M40 165 C200 165 360 165 520 165"/>
+          <path class="flow" d="M40 200 C200 196 360 188 520 182"/>
+          <path class="flow s" d="M40 232 C200 226 360 212 520 202"/>
+        </g>
+        <!-- electrode pairs on lower wall: narrow emitter + wide collector -->
+        <g fill="#A87C2A">
+          <rect x="88"  y="249" width="10" height="7" transform="rotate(-4 93 252)"/>
+          <rect x="112" y="246" width="34" height="7" transform="rotate(-4 129 250)"/>
+          <rect x="208" y="241" width="10" height="7" transform="rotate(-4 213 244)"/>
+          <rect x="232" y="238" width="34" height="7" transform="rotate(-4 249 242)"/>
+          <rect x="328" y="233" width="10" height="7" transform="rotate(-4 333 236)"/>
+          <rect x="352" y="230" width="34" height="7" transform="rotate(-4 369 234)"/>
+          <rect x="448" y="224" width="10" height="7" transform="rotate(-4 453 228)"/>
+          <rect x="472" y="222" width="34" height="7" transform="rotate(-4 489 226)"/>
+        </g>
+        <!-- field lines between electrodes -->
+        <g fill="none" stroke="#A87C2A" stroke-width="1.2" stroke-dasharray="2 4">
+          <path d="M95 247 Q112 222 128 244"/><path d="M95 247 Q115 208 138 243"/>
+          <path d="M215 239 Q232 214 248 236"/><path d="M215 239 Q235 200 258 235"/>
+          <path d="M335 231 Q352 206 368 228"/><path d="M335 231 Q355 192 378 227"/>
+          <path d="M455 222 Q472 198 488 220"/><path d="M455 222 Q475 184 498 219"/>
+        </g>
+        <!-- labels -->
+        <g font-family="Public Sans, sans-serif" font-size="13" fill="#2B3340">
+          <text x="30" y="52">Converging channel</text>
+          <text x="210" y="290">Inline planar electrode pairs</text>
+          <line x1="236" y1="276" x2="240" y2="252" stroke="#5D6878" stroke-width="1"/>
+          <text x="30" y="312" fill="#5D6878">Dielectric liquid flows left to right</text>
+          <line x1="268" y1="308" x2="330" y2="308" stroke="#14273F" stroke-width="1.6" marker-end="url(#arrow)"/>
+        </g>
+      </svg>
+      <figcaption>Schematic of my doctoral research: an EHD conduction pump. Charge layers that form near each electrode pair drag the liquid along, so the pump has no moving parts.</figcaption>
+    </figure>
+  </div>
+</header>
+
+<main>
+<section class="block" id="about">
+  <div class="wrap two">
+    <div class="portrait">
+      <img src="photo.jpg" alt="Portrait of Rahul Sahu" width="343" height="330">
+      <p>Department of Mechanical Engineering, CGIT Raipur</p>
+    </div>
+    <div>
+      <h2>About</h2>
+      <p>I have taught thermal and fluid sciences at Chhattisgarh Institute of Technology (CGIT), Raipur, formerly Government Engineering College, Raipur, since October 2016. I joined after selection with 2nd rank in the Chhattisgarh Public Service Commission examination for Assistant Professor. Before that, I worked as an Assistant Executive Engineer (Production) at ONGC, Mumbai.</p>
+      <p>Since July 2022, I have been a part-time Ph.D. scholar at IIT Bhilai, working under Dr. Vijay S. Duryodhan on electrohydrodynamic pumps for thermal management of electronic devices.</p>
+
+      <h3>Education and career</h3>
+      <ol class="timeline">
+        <li><span class="when">2022 to present</span><strong>Ph.D., Mechanical Engineering</strong>, Indian Institute of Technology Bhilai (CPI 8.20)</li>
+        <li><span class="when">October 2016 to present</span><strong>Assistant Professor, Mechanical Engineering</strong>, CGIT Raipur (formerly GEC Raipur)</li>
+        <li><span class="when">June to October 2016</span><strong>Assistant Executive Engineer (Production)</strong>, ONGC, Mumbai</li>
+        <li><span class="when">2012 to 2014</span><strong>M.Tech, Mechanical Engineering</strong>, Indian Institute of Technology Bombay (CPI 8.49)</li>
+        <li><span class="when">2008 to 2012</span><strong>B.E., Mechanical Engineering</strong>, Bhilai Institute of Technology, Durg (80.25%)</li>
+      </ol>
+
+      <h3>Recognition</h3>
+      <ul class="list-plain">
+        <li>2nd rank, CGPSC examination for Assistant Professor (Mechanical Engineering)</li>
+        <li>All India Rank 332, GATE 2012 (Mechanical Engineering)</li>
+        <li>NPTEL Domain Certificate in Energy Systems (2026) and 7 NPTEL Star recognitions</li>
+        <li>AICTE Tuition Fee Waiver scholarship, 2008 to 2012</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="block alt" id="research">
+  <div class="wrap">
+    <h2>Research</h2>
+    <p class="lede">Electrohydrodynamic (EHD) conduction pumps move dielectric liquids using electric fields alone. They are compact, silent and easy to control, which makes them promising for cooling high-heat-flux electronics. I model these pumps in COMSOL Multiphysics, coupling electrostatics, charge transport and fluid flow.</p>
+    <div class="cols">
+      <div>
+        <h3>Ongoing</h3>
+        <p><strong>Development of an Electrohydrodynamic Pump for Thermal Management of Electronic Devices</strong><br><span class="status">Ph.D. thesis, IIT Bhilai, 2022 to present</span></p>
+        <ul>
+          <li>Numerical modelling with inline planar electrodes, coupling the Nernst–Planck and Poisson equations with fluid flow</li>
+          <li>Validation against published results</li>
+          <li>Effect of applied voltage, polarity and converging channel geometry on pump performance</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Completed</h3>
+        <ul>
+          <li>Numerical study of an EHD pump with inline planar electrodes, presented at FMFP 2025</li>
+          <li>Numerical simulation of an EHD pump using COMSOL, published 2024</li>
+          <li>Non-equilibrium two-phase flow through a channel in OpenFOAM, validated against experiments (M.Tech, IIT Bombay, under Prof. Shivasubramanian Gopalakrishnan)</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Planned</h3>
+        <ul>
+          <li>Experimental characterisation of EHD conduction pumps</li>
+          <li>EHD-driven cooling loops for electronics</li>
+          <li>Electrode and channel design for higher pressure and flow rate</li>
+        </ul>
+        <p class="status">Tools: COMSOL Multiphysics, OpenFOAM, ANSYS, ParaView, MATLAB, Python</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="publications">
+  <div class="wrap">
+    <h2>Publications</h2>
+    <dl class="facts">
+      <div><dt>Citations</dt><dd>67</dd></div>
+      <div><dt>h-index</dt><dd>2</dd></div>
+      <div><dt>i10-index</dt><dd>2</dd></div>
+    </dl>
+    <p class="muted">Google Scholar, December 2026. Full record on <a href="https://scholar.google.com/citations?user=5gPqKdQAAAAJ&amp;hl=en">Google Scholar</a>, <a href="https://orcid.org/0000-0002-1454-8646">ORCID</a> and <a href="https://www.researchgate.net/profile/Rahul-Sahu-37">ResearchGate</a>.</p>
+
+    <h3>Journal articles</h3>
+    <ol class="pubs">
+      <li><strong>R. Sahu</strong>, Anjana and R. Nareti, “Numerical simulation of electrohydrodynamic pump using COMSOL,” <em>Journal of Engineering and Technology Management</em>, vol. 72 (April–June 2024), pp. 1336–1344, 2024.</li>
+    </ol>
+
+    <h3>Conference papers</h3>
+    <ol class="pubs">
+      <li><strong>R. Sahu</strong>, V. S. Duryodhan and B. Gurung, “Numerical study of electrohydrodynamic pump with inline planar electrodes,” 12th International and 52nd National Conference on Fluid Mechanics and Fluid Power (FMFP 2025), Nirma University. In production for <em>Advances in Fluid Mechanics and Fluid Power, Vol. 1: Select Proceedings of FMFP 2025</em>, Springer.</li>
+      <li>A. S. Yadav, P. Singh, <strong>R. Sahu</strong>, P. Thangamuthu, R. S. Narain, Y. A. Rao, A. Balu <em>et al.</em>, “Potential utilization of turpentine oil as an alternative fuel,” <em>Materials Today: Proceedings</em>, vol. 63, pp. A1–A8, 2022.</li>
+      <li>S. Sparsh, C. S. Ramakrishna, <strong>R. Sahu</strong>, R. S. Narain, J. K. Sohal, M. Sahu <em>et al.</em>, “Future prospects of biodiesel production from jatropha in India,” <em>Materials Today: Proceedings</em>, vol. 63, pp. A22–A26, 2022.</li>
+      <li>S. Sharma and <strong>R. Sahu</strong>, “Heating and cooling analysis of workshop using CFD simulation,” Bangalore, 2020.</li>
+    </ol>
+
+    <h3>Presentations</h3>
+    <ol class="pubs">
+      <li>“A comparative study of the schooling education system with adaptation of emerging technologies,” 9th International Conference on Micro-Electronics, Electromagnetics and Telecommunications (ICMEET 2024), STPI Kolkata, 19–20 December 2024.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="block alt" id="teaching">
+  <div class="wrap">
+    <h2>Teaching</h2>
+    <p class="lede">I teach undergraduate Mechanical Engineering at CGIT Raipur and run the Heat and Mass Transfer and the Refrigeration and Air-Conditioning laboratories.</p>
+    <div class="cols">
+      <div>
+        <h3>Thermal and fluid sciences</h3>
+        <ul><li>Heat and Mass Transfer</li><li>Thermodynamics and Applied Thermodynamics</li><li>IC Engines</li><li>Fluid Mechanics and Fluid Machinery</li></ul>
+      </div>
+      <div>
+        <h3>Manufacturing and management</h3>
+        <ul><li>Machine Tool Technology</li><li>Production Management</li><li>Computer Assisted Design</li></ul>
+      </div>
+      <div>
+        <h3>Automation and laboratories</h3>
+        <ul><li>Robotics</li><li>Heat and Mass Transfer Laboratory</li><li>Refrigeration and Air-Conditioning Laboratory</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="development">
+  <div class="wrap">
+    <h2>Professional development</h2>
+    <p class="lede">Since 2019 I have completed 22 NPTEL courses from the IITs, topped 4 of them, and earned 7 NPTEL Star recognitions. In 2026 I received the NPTEL Domain Certificate in Energy Systems, and NPTEL featured my learning journey in <a href="https://stories.nptel.ac.in/index.php/2026/11/03/when-learning-meets-research-rahul-sahus-nptel-story/">When Learning Meets Research</a>.</p>
+
+    <h3>Course toppers</h3>
+    <div class="table-wrap">
+    <table>
+      <thead><tr><th>Course</th><th>Session</th><th class="num">Score</th><th>Certificate</th></tr></thead>
+      <tbody>
+        <tr><td>IC Engines and Gas Turbines</td><td>Jan–Apr 2026</td><td class="num">77%</td><td>Elite + Silver</td></tr>
+        <tr><td>Conduction and Convection Heat Transfer</td><td>Jan–Apr 2026</td><td class="num">75%</td><td>Elite + Silver</td></tr>
+        <tr><td>Basics of Mechanical Engineering – 3</td><td>Jul–Dec 2025</td><td class="num">92%</td><td>Elite + Gold</td></tr>
+        <tr><td>Convective Heat Transfer</td><td>Jan–Apr 2025</td><td class="num">80%</td><td>Elite + Silver</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <h3>Other courses</h3>
+    <p>Applied Thermodynamics, Fundamentals of Heat Transfer, Fluid Dynamics and Turbomachines, Introduction to Fluid Mechanics, Patent Drafting for Beginners, Applied Numerical Methods, Applied Computational Fluid Dynamics, Thermal Engineering: Basic and Applied, Thermodynamics, Microfluidics and Nanofluidics, Computational Fluid Dynamics, Advanced Fluid Mechanics, Advanced Thermodynamics and Combustion, Steam and Gas Power Systems, Adolescent Health and Well-Being, Financial Mathematics, and Accreditation and Outcome Based Learning.</p>
+
+    <h3>Faculty development programmes attended</h3>
+    <ul class="list-plain">
+      <li>All 8 NITTT modules mandated by AICTE</li>
+      <li>Research Methodology, IIT Bhilai</li>
+      <li>Professional Development Training, IIM Raipur</li>
+      <li>Communication Skills, NITTTR Chandigarh</li>
+      <li>CNC Machine Techniques, CIPET Raipur; Recent Trends in Manufacturing Techniques, CIPET Korba</li>
+    </ul>
+  </div>
+</section>
+
+<section class="block alt" id="service">
+  <div class="wrap">
+    <h2>Academic service</h2>
+    <div class="cols">
+      <div>
+        <h3>Programmes organised</h3>
+        <p>Co-coordinator, AICTE ATAL Academy Faculty Development Programme on <em>Artificial Intelligence Integrated Solar Energy Systems for Smart and Sustainable Power Generation</em>, CGIT Raipur, 7–12 September 2026. Coordinator: Dr. Ajay Tripathi.</p>
+      </div>
+      <div>
+        <h3>Reviewer and examination roles</h3>
+        <ul>
+          <li>Observer, National Testing Agency (2026)</li>
+          <li>Reviewer, INSPIRE Awards – MANAK (2021 to present)</li>
+          <li>Reviewer, CVIP 2026 (NIT Calicut), IEEE CVMI 2026 (COEP Pune) and ICSIT 2025 (Nagpur)</li>
+          <li>Language translator for NPTEL courses</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Institutional roles</h3>
+        <ul>
+          <li>In-charge, NBA accreditation Criteria 4 and 5</li>
+          <li>Member, MERITE Committee</li>
+          <li>Member, IQAC (2020 to 2025)</li>
+          <li>Member of IEI, ISHRAE and ISTE</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p class="lede">I welcome enquiries about research collaboration, expert lectures, faculty development programmes and examination work.</p>
+    <div class="contact-grid">
+      <div>
+        <h3>Office</h3>
+        <p>Department of Mechanical Engineering<br>Chhattisgarh Institute of Technology (CGIT)<br>Sejbahar, Raipur, Chhattisgarh 492015</p>
+      </div>
+      <div>
+        <h3>Email and phone</h3>
+        <p><a href="mailto:rahuliitb14@gmail.com">rahuliitb14@gmail.com</a><br>+91 99772 49992</p>
+      </div>
+      <div>
+        <h3>Profiles</h3>
+        <p><a href="https://scholar.google.com/citations?user=5gPqKdQAAAAJ&amp;hl=en">Google Scholar</a><br><a href="https://orcid.org/0000-0002-1454-8646">ORCID</a><br><a href="https://www.researchgate.net/profile/Rahul-Sahu-37">ResearchGate</a><br><a href="https://www.linkedin.com/in/rahul-sahu-04964964/">LinkedIn</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Rahul Sahu. Department of Mechanical Engineering, CGIT Raipur.</div>
+</footer>
+
+<script>
+  const btn=document.querySelector('.menu-btn'),menu=document.getElementById('menu');
+  btn.addEventListener('click',()=>{const o=menu.classList.toggle('open');btn.setAttribute('aria-expanded',o);});
+  menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{menu.classList.remove('open');btn.setAttribute('aria-expanded',false);}));
+</script>
+</body>
+</html>
