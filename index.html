@@ -157,7 +157,7 @@ footer a{color:var(--white)}
     <figure class="pump">
       <svg viewBox="0 0 560 330" role="img" aria-labelledby="pumpTitle pumpDesc">
         <title id="pumpTitle">Schematic of an electrohydrodynamic conduction pump</title>
-        <desc id="pumpDesc">A converging channel filled with dielectric liquid. Pairs of planar electrodes on the lower wall drive the liquid from left to right.</desc>
+        <desc id="pumpDesc">A converging channel filled with dielectric liquid. Pairs of planar electrodes on the upper and lower walls drive the liquid from left to right.</desc>
         <defs>
           <linearGradient id="liquid" x1="0" x2="1" y1="0" y2="0">
             <stop offset="0" stop-color="#E3EAF2"/><stop offset="1" stop-color="#D5DFEA"/>
@@ -195,10 +195,13 @@ footer a{color:var(--white)}
           <path d="M335 231 Q352 206 368 228"/><path d="M335 231 Q355 192 378 227"/>
           <path d="M455 222 Q472 198 488 220"/><path d="M455 222 Q475 184 498 219"/>
         </g>
+        <!-- electrode pairs on upper wall -->
+        <g fill="#A87C2A"><rect x="88" y="78.5" width="10" height="7" transform="rotate(4 93 82.0)"/><rect x="112" y="81.0" width="34" height="7" transform="rotate(4 129 84.5)"/><rect x="208" y="86.9" width="10" height="7" transform="rotate(4 213 90.4)"/><rect x="232" y="89.4" width="34" height="7" transform="rotate(4 249 92.9)"/><rect x="328" y="95.3" width="10" height="7" transform="rotate(4 333 98.8)"/><rect x="352" y="97.8" width="34" height="7" transform="rotate(4 369 101.3)"/><rect x="448" y="103.7" width="10" height="7" transform="rotate(4 453 107.2)"/><rect x="472" y="106.2" width="34" height="7" transform="rotate(4 489 109.7)"/></g>
+        <g fill="none" stroke="#A87C2A" stroke-width="1.2" stroke-dasharray="2 4"><path d="M95 86.5 Q112 111.5 128 89.0"/><path d="M95 86.5 Q115 125.5 138 89.7"/><path d="M215 94.9 Q232 119.9 248 97.4"/><path d="M215 94.9 Q235 133.9 258 98.1"/><path d="M335 103.3 Q352 128.3 368 105.8"/><path d="M335 103.3 Q355 142.3 378 106.5"/><path d="M455 111.7 Q472 136.7 488 114.2"/><path d="M455 111.7 Q475 150.7 498 114.9"/></g>
         <!-- labels -->
         <g font-family="Public Sans, sans-serif" font-size="13" fill="#2B3340">
           <text x="30" y="52">Converging channel</text>
-          <text x="210" y="290">Inline planar electrode pairs</text>
+          <text x="210" y="290">Inline planar electrode pairs (both walls)</text>
           <line x1="236" y1="276" x2="240" y2="252" stroke="#5D6878" stroke-width="1"/>
           <text x="30" y="312" fill="#5D6878">Dielectric liquid flows left to right</text>
           <line x1="268" y1="308" x2="330" y2="308" stroke="#14273F" stroke-width="1.6" marker-end="url(#arrow)"/>
