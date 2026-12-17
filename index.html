@@ -195,9 +195,22 @@ footer a{color:var(--white)}
           <path d="M335 231 Q352 206 368 228"/><path d="M335 231 Q355 192 378 227"/>
           <path d="M455 222 Q472 198 488 220"/><path d="M455 222 Q475 184 498 219"/>
         </g>
-        <!-- electrode pairs on upper wall -->
-        <g fill="#A87C2A"><rect x="88" y="78.5" width="10" height="7" transform="rotate(4 93 82.0)"/><rect x="112" y="81.0" width="34" height="7" transform="rotate(4 129 84.5)"/><rect x="208" y="86.9" width="10" height="7" transform="rotate(4 213 90.4)"/><rect x="232" y="89.4" width="34" height="7" transform="rotate(4 249 92.9)"/><rect x="328" y="95.3" width="10" height="7" transform="rotate(4 333 98.8)"/><rect x="352" y="97.8" width="34" height="7" transform="rotate(4 369 101.3)"/><rect x="448" y="103.7" width="10" height="7" transform="rotate(4 453 107.2)"/><rect x="472" y="106.2" width="34" height="7" transform="rotate(4 489 109.7)"/></g>
-        <g fill="none" stroke="#A87C2A" stroke-width="1.2" stroke-dasharray="2 4"><path d="M95 86.5 Q112 111.5 128 89.0"/><path d="M95 86.5 Q115 125.5 138 89.7"/><path d="M215 94.9 Q232 119.9 248 97.4"/><path d="M215 94.9 Q235 133.9 258 98.1"/><path d="M335 103.3 Q352 128.3 368 105.8"/><path d="M335 103.3 Q355 142.3 378 106.5"/><path d="M455 111.7 Q472 136.7 488 114.2"/><path d="M455 111.7 Q475 150.7 498 114.9"/></g>
+        <!-- mirror image on upper wall -->
+        <g transform="matrix(1 0 0 -1 0 330)"><g fill="#A87C2A">
+          <rect x="88"  y="249" width="10" height="7" transform="rotate(-4 93 252)"/>
+          <rect x="112" y="246" width="34" height="7" transform="rotate(-4 129 250)"/>
+          <rect x="208" y="241" width="10" height="7" transform="rotate(-4 213 244)"/>
+          <rect x="232" y="238" width="34" height="7" transform="rotate(-4 249 242)"/>
+          <rect x="328" y="233" width="10" height="7" transform="rotate(-4 333 236)"/>
+          <rect x="352" y="230" width="34" height="7" transform="rotate(-4 369 234)"/>
+          <rect x="448" y="224" width="10" height="7" transform="rotate(-4 453 228)"/>
+          <rect x="472" y="222" width="34" height="7" transform="rotate(-4 489 226)"/>
+        </g><g fill="none" stroke="#A87C2A" stroke-width="1.2" stroke-dasharray="2 4">
+          <path d="M95 247 Q112 222 128 244"/><path d="M95 247 Q115 208 138 243"/>
+          <path d="M215 239 Q232 214 248 236"/><path d="M215 239 Q235 200 258 235"/>
+          <path d="M335 231 Q352 206 368 228"/><path d="M335 231 Q355 192 378 227"/>
+          <path d="M455 222 Q472 198 488 220"/><path d="M455 222 Q475 184 498 219"/>
+        </g></g>
         <!-- labels -->
         <g font-family="Public Sans, sans-serif" font-size="13" fill="#2B3340">
           <text x="30" y="52">Converging channel</text>
